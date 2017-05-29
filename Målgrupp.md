@@ -1,0 +1,1 @@
+Cat care är till för de som antingen inte kan ta hand om sin katt under ett par veckor/månader eller vill t.ex. vill resa bort under sommaren. Det innebär att våra kunder kan vara allt från en gammal farmor till en hel familj.
