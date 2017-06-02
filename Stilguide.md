@@ -1,10 +1,10 @@
-##Colorscheme: Black & white
+## Colorscheme: Black & white
 
-##Backgroundcolor: background picture
+## Backgroundcolor: background picture
 
-##Text style: sans-serif
+## Text style: sans-serif
 
-##Textcolor: black & white
+## Textcolor: black & white
 
 ## Devices
 Samsung galaxy s5 display(360 x 640)px
@@ -21,7 +21,7 @@ Desktop(> 1024)px
 
 * footer(main site only)
 
-##Header:
+## Header:
 
 * Background color: black
 
@@ -31,7 +31,7 @@ Desktop(> 1024)px
 
 * Shadow: 0px 1px 5px 0px #1c2024
 
-##footer:
+## footer:
 * width: 50vw
 
 * height: 15vh
