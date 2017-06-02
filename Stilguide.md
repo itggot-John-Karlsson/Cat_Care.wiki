@@ -1,10 +1,11 @@
-## Colorscheme: Black & white
+## General Style
+*  Colorscheme: Black & white
 
-## Backgroundcolor: background picture
+*  Backgroundcolor: background picture
 
-## Text style: sans-serif
+*  Text style: sans-serif
 
-## Textcolor: black & white
+*  Textcolor: black & white
 
 ## Devices
 Samsung galaxy s5 display(360 x 640)px
