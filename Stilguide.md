@@ -16,7 +16,7 @@ Desktop(> 1024)px
 
 
 
-##Site structure(main page):
+## Site structure(main page):
 
 * Header
 
